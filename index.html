@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskBuddy · Dashboard Analisis Bisnis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input class="sr" type="radio" name="f" id="f-all" checked><input class="sr" type="radio" name="f" id="f-layanan"><input class="sr" type="radio" name="f" id="f-marketing"><input class="sr" type="radio" name="f" id="f-kinerja"><input class="sr" type="radio" name="f" id="f-transaksi"><input class="sr" type="radio" name="f" id="f-customer"><input class="sr" type="checkbox" id="dark">
+
+<header class="top">
+  <div class="top-row">
+    <h1>TaskBuddy<span>Dashboard analisis bisnis</span></h1>
+    <div class="tools"><label class="sw" for="dark">Mode gelap</label></div>
+  </div>
+  <nav class="nav" aria-label="Filter kelompok query">
+    <label for="f-all">Semua</label><label for="f-layanan">Layanan</label><label for="f-marketing">Marketing</label><label for="f-kinerja">Kinerja &amp; kepuasan</label><label for="f-transaksi">Pembayaran &amp; pengiriman</label><label for="f-customer">Retensi customer</label>
+  </nav>
+</header>
+
+<main>
+<section class="kpis" aria-label="Ringkasan">
+    <div class="kpi"><small>Pesanan aktif</small><b>432</b><span>dari Q5 (tanpa yang dibatalkan)</span></div>
+    <div class="kpi"><small>Customer terdaftar</small><b>116</b><span>dari Q10, semua segmen</span></div>
+    <div class="kpi"><small>Rating rata-rata</small><b>4,45 / 5</b><span>dari Q6, 347 ulasan</span></div>
+    <div class="kpi"><small>Uang masuk Nov 2026</small><b>Rp 7.060.000</b><span>dari Q7, Tunai + QRIS</span></div>
+  </section>
+
+  <div class="grid">
+
+    <!-- Q1 -->
+    <section class="panel s6" id="q1" data-g="layanan">
+      <h2><b>Q1</b>Top 3 layanan per kategori</h2>
+      <p>Layanan andalan tiap kategori dan seberapa besar kategori bergantung padanya.</p>
+      <details open><summary>Cetak &amp; Fotokopi</summary>
+      <div class="row"><span>Print dokumen hitam putih<small>Rp 4.820.000</small></span><div class="track"><i style="--w:46.3%"></i></div><b>46,30%</b></div>
+      <div class="row"><span>Print warna<small>Rp 3.150.000</small></span><div class="track"><i style="--w:30.3%"></i></div><b>30,30%</b></div>
+      <div class="row"><span>Jilid spiral<small>Rp 1.140.000</small></span><div class="track"><i style="--w:11%"></i></div><b>11,00%</b></div>
+      </details><details open><summary>Desain Grafis</summary>
+      <div class="row"><span>Desain poster<small>Rp 2.600.000</small></span><div class="track"><i style="--w:41.2%"></i></div><b>41,20%</b></div>
+      <div class="row"><span>Desain feed Instagram<small>Rp 1.900.000</small></span><div class="track"><i style="--w:30.1%"></i></div><b>30,10%</b></div>
+      <div class="row"><span>Desain logo<small>Rp 1.210.000</small></span><div class="track"><i style="--w:19.2%"></i></div><b>19,20%</b></div>
+      </details><details open><summary>Pengetikan &amp; Olah Data</summary>
+      <div class="row"><span>Ketik ulang dokumen<small>Rp 1.750.000</small></span><div class="track"><i style="--w:52.4%"></i></div><b>52,40%</b></div>
+      <div class="row"><span>Olah data Excel<small>Rp 980.000</small></span><div class="track"><i style="--w:29.3%"></i></div><b>29,30%</b></div>
+      <div class="row"><span>Format skripsi<small>Rp 410.000</small></span><div class="track"><i style="--w:12.3%"></i></div><b>12,30%</b></div>
+      </details><p class="foot">Klik nama kategori untuk membuka/menutup. Panjang bar = kontribusi layanan dalam kategorinya (nilai sebelum diskon).</p>
+    </section>
+
+    <!-- Q2 -->
+    <section class="panel s6" id="q2" data-g="layanan">
+      <h2><b>Q2</b>Pasangan layanan yang sering dipesan bersamaan</h2>
+      <p>Kandidat paket bundling. Dihitung dari 432 pesanan aktif.</p>
+      <div class="row"><span>Print hitam putih + Jilid spiral</span><div class="track"><i style="--w:100%"></i></div><b>64 · 14,81%</b></div>
+      <div class="row"><span>Print warna + Jilid spiral</span><div class="track"><i style="--w:79.7%"></i></div><b>51 · 11,81%</b></div>
+      <div class="row"><span>Print hitam putih + Print warna</span><div class="track"><i style="--w:67.2%"></i></div><b>43 · 9,95%</b></div>
+      <div class="row"><span>Desain poster + Print warna</span><div class="track"><i style="--w:59.4%"></i></div><b>38 · 8,80%</b></div>
+      <div class="row"><span>Desain feed IG + Desain poster</span><div class="track"><i style="--w:48.4%"></i></div><b>31 · 7,18%</b></div>
+      <div class="row"><span>Ketik ulang + Print hitam putih</span><div class="track"><i style="--w:42.2%"></i></div><b>27 · 6,25%</b></div>
+      <div class="row"><span>Format skripsi + Jilid spiral</span><div class="track"><i style="--w:37.5%"></i></div><b>24 · 5,56%</b></div>
+      <div class="row"><span>Olah data Excel + Ketik ulang</span><div class="track"><i style="--w:34.4%"></i></div><b>22 · 5,09%</b></div>
+      <div class="row"><span>Desain logo + Desain feed IG</span><div class="track"><i style="--w:29.7%"></i></div><b>19 · 4,40%</b></div>
+      <div class="row"><span>Format skripsi + Print hitam putih</span><div class="track"><i style="--w:25%"></i></div><b>16 · 3,70%</b></div>
+      <p class="foot">Angka di kanan: jumlah pesanan bersama · persen dari seluruh pesanan aktif.</p>
+    </section>
+
+    <!-- Q3 -->
+    <section class="panel s6" id="q3" data-g="marketing">
+      <h2><b>Q3</b>Apakah voucher menaikkan nilai pesanan?</h2>
+      <p>Rata-rata nilai pesanan sebelum diskon, customer yang sama, dengan vs tanpa voucher.</p>
+      <div class="legend"><span><i style="--c:var(--amber)"></i>Tanpa voucher</span><span><i style="--c:var(--teal)"></i>Dengan voucher</span></div>
+      <div class="row duo"><span>Organisasi/Komunitas<small>6 customer</small></span><div><div class="track"><i data-tip="Tanpa voucher: Rp 96.000" style="--w:73.3%;--c:var(--amber)"></i></div><div class="track"><i data-tip="Dengan voucher: Rp 131.000" style="--w:100%"></i></div></div><b><span class="pill">+36,46%</span></b></div>
+      <div class="row duo"><span>Mahasiswa<small>18 customer</small></span><div><div class="track"><i data-tip="Tanpa voucher: Rp 41.200" style="--w:31.5%;--c:var(--amber)"></i></div><div class="track"><i data-tip="Dengan voucher: Rp 52.800" style="--w:40.3%"></i></div></div><b><span class="pill">+28,16%</span></b></div>
+      <div class="row duo"><span>Individu/Umum<small>7 customer</small></span><div><div class="track"><i data-tip="Tanpa voucher: Rp 35.000" style="--w:26.7%;--c:var(--amber)"></i></div><div class="track"><i data-tip="Dengan voucher: Rp 38.500" style="--w:29.4%"></i></div></div><b><span class="pill">+10,00%</span></b></div>
+      <div class="row duo"><span>Pelajar<small>9 customer</small></span><div><div class="track"><i data-tip="Tanpa voucher: Rp 28.500" style="--w:21.8%;--c:var(--amber)"></i></div><div class="track"><i data-tip="Dengan voucher: Rp 31.200" style="--w:23.8%"></i></div></div><b><span class="pill">+9,47%</span></b></div>
+      <div class="row duo"><span>Kepanitiaan<small>5 customer</small></span><div><div class="track"><i data-tip="Tanpa voucher: Rp 118.000" style="--w:90.1%;--c:var(--amber)"></i></div><div class="track"><i data-tip="Dengan voucher: Rp 109.000" style="--w:83.2%"></i></div></div><b><span class="pill neg">−7,63%</span></b></div>
+      <p class="foot">Skala bar: Rp 131.000 = penuh. Hanya customer yang pernah memesan dengan dan tanpa voucher.</p>
+    </section>
+
+    <!-- Q4 -->
+    <section class="panel s6" id="q4" data-g="marketing">
+      <h2><b>Q4</b>Target promosi voucher</h2>
+      <p>Customer dengan minimal 10 pesanan yang paling jarang memakai voucher.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Customer</th><th>Jenis</th><th class="n">Pesanan</th><th class="n">Pakai voucher</th><th class="n">Total belanja</th></tr></thead>
+        <tbody>
+          <tr><td>Customer 014</td><td>Mahasiswa</td><td class="n">18</td><td class="n"><span class="pill neg">0</span></td><td class="n">Rp 1.482.000</td></tr>
+          <tr><td>Customer 027</td><td>Kepanitiaan</td><td class="n">15</td><td class="n"><span class="pill neg">0</span></td><td class="n">Rp 1.265.000</td></tr>
+          <tr><td>Customer 003</td><td>Organisasi/Komunitas</td><td class="n">14</td><td class="n"><span class="pill warn">1</span></td><td class="n">Rp 2.040.000</td></tr>
+          <tr><td>Customer 041</td><td>Mahasiswa</td><td class="n">13</td><td class="n"><span class="pill warn">1</span></td><td class="n">Rp 905.000</td></tr>
+          <tr><td>Customer 009</td><td>Individu/Umum</td><td class="n">12</td><td class="n"><span class="pill warn">1</span></td><td class="n">Rp 640.000</td></tr>
+          <tr><td>Customer 052</td><td>Mahasiswa</td><td class="n">12</td><td class="n">2</td><td class="n">Rp 786.000</td></tr>
+          <tr><td>Customer 036</td><td>Mahasiswa</td><td class="n">10</td><td class="n">2</td><td class="n">Rp 698.000</td></tr>
+          <tr><td>Customer 018</td><td>Pelajar</td><td class="n">11</td><td class="n">2</td><td class="n">Rp 512.000</td></tr>
+        </tbody>
+      </table></div>
+      <p class="foot">Urutan: pemakaian voucher paling sedikit, lalu total belanja terbesar (maks. 20 baris).</p>
+    </section>
+
+    <!-- Q5 -->
+    <section class="panel s6" id="q5" data-g="kinerja">
+      <h2><b>Q5</b>Revisi per pegawai</h2>
+      <p>Rasio revisi dibanding jumlah pesanan yang ditangani.</p>
+      <div class="row"><span>Pegawai 3<small>96 pesanan · 41 revisi · 29 pesanan direvisi</small></span><div class="track"><i style="--w:100%;--c:var(--red)"></i></div><b>0,427</b></div>
+      <div class="row"><span>Pegawai 1<small>118 pesanan · 45 revisi · 33 pesanan direvisi</small></span><div class="track"><i style="--w:89.2%;--c:var(--amber)"></i></div><b>0,381</b></div>
+      <div class="row"><span>Pegawai 4<small>87 pesanan · 29 revisi · 22 pesanan direvisi</small></span><div class="track"><i style="--w:78.0%;--c:var(--amber)"></i></div><b>0,333</b></div>
+      <div class="row"><span>Pegawai 2<small>131 pesanan · 38 revisi · 30 pesanan direvisi</small></span><div class="track"><i style="--w:67.9%"></i></div><b>0,290</b></div>
+      <p class="foot">Rasio = jumlah revisi ÷ jumlah pesanan. Makin rendah makin baik.</p>
+    </section>
+
+    <!-- Q6 -->
+    <section class="panel s6" id="q6" data-g="kinerja">
+      <h2><b>Q6</b>Kepuasan customer per jenis</h2>
+      <p>Rata-rata rating, jumlah ulasan, dan porsi ulasan negatif (rating 2 ke bawah).</p>
+      <div class="row"><span>Mahasiswa<small>142 ulasan · 98 bintang 5</small></span><div class="track"><i style="--w:92.4%"></i></div><b>4,62 <span class="pill">2,11%</span></b></div>
+      <div class="row"><span>Individu/Umum<small>61 ulasan · 38 bintang 5</small></span><div class="track"><i style="--w:89.6%"></i></div><b>4,48 <span class="pill">4,92%</span></b></div>
+      <div class="row"><span>Organisasi/Komunitas<small>47 ulasan · 27 bintang 5</small></span><div class="track"><i style="--w:88%"></i></div><b>4,40 <span class="pill">4,26%</span></b></div>
+      <div class="row"><span>Pelajar<small>58 ulasan · 30 bintang 5</small></span><div class="track"><i style="--w:86.2%;--c:var(--amber)"></i></div><b>4,31 <span class="pill warn">6,90%</span></b></div>
+      <div class="row"><span>Kepanitiaan<small>39 ulasan · 16 bintang 5</small></span><div class="track"><i style="--w:81%;--c:var(--red)"></i></div><b>4,05 <span class="pill neg">10,26%</span></b></div>
+      <p class="foot">Skala bar: 5,00 = penuh. Pil di kanan: persentase ulasan negatif.</p>
+    </section>
+
+    <!-- Q7 -->
+    <section class="panel s6" id="q7" data-g="transaksi">
+      <h2><b>Q7</b>Tren pembayaran Tunai vs QRIS</h2>
+      <p>Uang masuk per bulan (DP dan Lunas).</p>
+      <input class="sr" type="checkbox" id="s-t" checked><input class="sr" type="checkbox" id="s-q" checked><div class="legend"><label for="s-t"><i style="--c:var(--amber)"></i>Tunai</label><label for="s-q"><i style="--c:var(--teal)"></i>QRIS</label><span>(klik untuk sembunyikan/tampilkan)</span></div>
+      <div class="cols">
+        <div class="month"><div class="pair"><i class="t" data-tip="Tunai Jul: Rp 3.120.000" style="--h:69%;--c:var(--amber)"></i><i class="q" data-tip="QRIS Jul: Rp 1.980.000" style="--h:44%;--c:var(--teal)"></i></div>2026-07</div>
+        <div class="month"><div class="pair"><i class="t" data-tip="Tunai Agu: Rp 3.350.000" style="--h:74%;--c:var(--amber)"></i><i class="q" data-tip="QRIS Agu: Rp 2.640.000" style="--h:58%;--c:var(--teal)"></i></div>2026-08</div>
+        <div class="month"><div class="pair"><i class="t" data-tip="Tunai Sep: Rp 2.900.000" style="--h:64%;--c:var(--amber)"></i><i class="q" data-tip="QRIS Sep: Rp 3.410.000" style="--h:75%;--c:var(--teal)"></i></div>2026-09</div>
+        <div class="month"><div class="pair"><i class="t" data-tip="Tunai Okt: Rp 2.760.000" style="--h:61%;--c:var(--amber)"></i><i class="q" data-tip="QRIS Okt: Rp 3.980.000" style="--h:88%;--c:var(--teal)"></i></div>2026-10</div>
+        <div class="month"><div class="pair"><i class="t" data-tip="Tunai Nov: Rp 2.540.000" style="--h:56%;--c:var(--amber)"></i><i class="q" data-tip="QRIS Nov: Rp 4.520.000" style="--h:100%;--c:var(--teal)"></i></div>2026-11</div>
+      </div>
+      <div class="stats">
+        <span>QRIS Nov: <b>Rp 4.520.000</b> <span class="pill">+13,57%</span> · porsi 64,02%</span>
+        <span>Tunai Nov: <b>Rp 2.540.000</b> <span class="pill neg">−7,97%</span> · porsi 35,98%</span>
+      </div>
+      <p class="foot">Skala kolom: Rp 4.520.000 = tinggi penuh. Pertumbuhan dibanding bulan sebelumnya.</p>
+    </section>
+
+    <!-- Q8 -->
+    <section class="panel s6" id="q8" data-g="transaksi">
+      <h2><b>Q8</b>Ambil di toko vs Diantar</h2>
+      <p>Tingkat kegagalan pengiriman dan rata-rata hari penyelesaian per jenis customer.</p>
+      <div class="row"><span>Diantar · Kepanitiaan<small>4 gagal dari 31 pesanan · 2,8 hari</small></span><div class="track"><i style="--w:100%;--c:var(--red)"></i></div><b>12,90%</b></div>
+      <div class="row"><span>Diantar · Mahasiswa<small>7 gagal dari 74 pesanan · 2,1 hari</small></span><div class="track"><i style="--w:73.3%;--c:var(--amber)"></i></div><b>9,46%</b></div>
+      <div class="row"><span>Diantar · Pelajar<small>2 gagal dari 22 pesanan · 2,4 hari</small></span><div class="track"><i style="--w:70.5%;--c:var(--amber)"></i></div><b>9,09%</b></div>
+      <div class="row"><span>Diantar · Organisasi/Komunitas<small>2 gagal dari 28 pesanan · 3,0 hari</small></span><div class="track"><i style="--w:55.4%;--c:var(--amber)"></i></div><b>7,14%</b></div>
+      <div class="row"><span>Ambil di toko · Mahasiswa<small>1 gagal dari 96 pesanan · 0,6 hari</small></span><div class="track"><i style="--w:8.1%"></i></div><b>1,04%</b></div>
+      <div class="row"><span>Ambil di toko · Individu/Umum<small>0 gagal dari 33 pesanan · 0,4 hari</small></span><div class="track"><i style="--w:0%"></i></div><b>0,00%</b></div>
+      <p class="foot">Skala bar: 12,90% = penuh. Hari penyelesaian hanya dihitung untuk pesanan Terkirim.</p>
+    </section>
+
+    <!-- Q9 -->
+    <section class="panel s12" id="q9" data-g="customer">
+      <h2><b>Q9</b>Customer berulang yang berisiko berhenti memesan</h2>
+      <p>Sudah tidak memesan lebih dari 2× kebiasaan jarak pesanannya sendiri (minimal 3 pesanan). Tanggal acuan: 2026-12-08.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Customer</th><th class="n">Pesanan</th><th>Pesanan terakhir</th><th class="n">Hari tidak aktif</th><th class="n">Rata-rata jarak (hari)</th><th class="n">Estimasi pesanan terlewat</th><th class="n">Ulasan</th><th class="n">Ulasan negatif</th></tr></thead>
+        <tbody>
+          <tr><td>Customer 022</td><td class="n">7</td><td>2026-08-14</td><td class="n">116</td><td class="n">12,5</td><td class="n"><span class="pill neg">9,3</span></td><td class="n">4</td><td class="n">1</td></tr>
+          <tr><td>Customer 031</td><td class="n">9</td><td>2026-09-20</td><td class="n">79</td><td class="n">11,2</td><td class="n"><span class="pill neg">7,1</span></td><td class="n">6</td><td class="n">0</td></tr>
+          <tr><td>Customer 058</td><td class="n">5</td><td>2026-09-02</td><td class="n">97</td><td class="n">14,0</td><td class="n"><span class="pill neg">6,9</span></td><td class="n">3</td><td class="n"><span class="pill neg">2</span></td></tr>
+          <tr><td>Customer 012</td><td class="n">6</td><td>2026-10-18</td><td class="n">51</td><td class="n">15,2</td><td class="n"><span class="pill warn">3,4</span></td><td class="n">3</td><td class="n">0</td></tr>
+          <tr><td>Customer 047</td><td class="n">4</td><td>2026-10-05</td><td class="n">64</td><td class="n">21,3</td><td class="n"><span class="pill warn">3,0</span></td><td class="n">2</td><td class="n">0</td></tr>
+        </tbody>
+      </table></div>
+      <p class="foot">Nomor WhatsApp ada di hasil query tapi sengaja tidak ditampilkan di dashboard.</p>
+    </section>
+
+    <!-- Q10 -->
+    <section class="panel s12" id="q10" data-g="customer">
+      <h2><b>Q10</b>Segmentasi frekuensi pemesanan dan pemakaian voucher</h2>
+      <p>Persebaran 116 customer berdasarkan jumlah pesanan, dan seberapa banyak yang sudah memakai voucher.</p>
+      <div class="stack" role="img" aria-label="Persebaran customer: 21 belum pernah pesan, 64 pesan 1 sampai 4 kali, 19 pesan 5 sampai 9 kali, 12 pesan 10 kali atau lebih">
+        <i data-tip="0 kali: 21 customer" style="--n:21;--c:#b9c7c4"></i><i data-tip="1–4 kali: 64 customer · 14,06% pakai voucher" style="--n:64;--c:var(--teal-2)"></i><i data-tip="5–9 kali: 19 customer · 47,37% pakai voucher" style="--n:19;--c:var(--teal)"></i><i data-tip="10+ kali: 12 customer · 58,33% pakai voucher" style="--n:12;--c:#0a4d4a"></i>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>Segmen</th><th class="n">Customer</th><th class="n">Pengguna voucher</th><th class="n">% pengguna voucher</th><th class="n">Rata-rata belanja</th></tr></thead>
+        <tbody>
+          <tr><td>0 kali (belum pernah pesan)</td><td class="n">21</td><td class="n">0</td><td class="n">0,00%</td><td class="n">Rp 0</td></tr>
+          <tr><td>1–4 kali</td><td class="n">64</td><td class="n">9</td><td class="n">14,06%</td><td class="n">Rp 158.400</td></tr>
+          <tr><td>5–9 kali</td><td class="n">19</td><td class="n">9</td><td class="n">47,37%</td><td class="n">Rp 512.300</td></tr>
+          <tr><td>10+ kali (memenuhi syarat voucher)</td><td class="n">12</td><td class="n">7</td><td class="n">58,33%</td><td class="n">Rp 1.236.500</td></tr>
+        </tbody>
+      </table></div>
+      <p class="foot">Warna bar dari terang ke gelap mengikuti urutan baris tabel: 0 kali sampai 10+ kali.</p>
+    </section>
+
+  </div>
+
+  <p class="end">Cara mengganti data: jalankan query di DBeaver, lalu ubah angka teks dan nilai <code>--w</code> / <code>--h</code> di index.html. Nilai itu persen dari panjang bar (nilai ÷ nilai terbesar × 100).</p>
+</main>
+
+</body>
+</html>
